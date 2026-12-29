@@ -38,7 +38,8 @@
 
 ## 安装
 
-1. 从 [Releases](https://github.com/TjGai/GTA-VI-FaKeU-TV-Releases/releases) 下载最新压缩包（文件名带版本号，例如 `FaKeU-TV_v3.1.0.zip`）。
+1. 从 [Releases](https://github.com/TjGai/GTA-VI-FaKeU-TV-Releases/releases) 下载最新压缩包（文件名带版本号，例如 `FaKeU-TV_v3.1.13-debug.zip`）。
+   > 目前发布页提供的是带激活验证的最新预发布包（预发布标记）；旧版 `v3.1.0` 因不含激活验证已下架。
 2. 把压缩包里的 `yutv.asi`、`yutv.toml`、`ffmpeg.exe` 一起复制到 VODKA / VISE 的 `mods` 目录（通常是 `%LOCALAPPDATA%\VODKA\mods\`），即最终为 `mods\yutv.asi`、`mods\yutv.toml`、`mods\ffmpeg.exe`。
 3. 启动 GTA VI：首次使用会弹出「法克鱿TV · 首次激活」小窗，点「复制机器码」把机器码发给作者换取**验证码**，粘贴后点「激活」（成功后会生成 `mods\yutv.license`，下次启动不再询问）。
 4. 在游戏里打开电视，按 **`T`** 呼出法克鱿TV窗口。
