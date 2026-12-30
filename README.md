@@ -54,7 +54,7 @@
 
 - 组件缺失时，播放器会提示「无法播放该视频：缺少视频解码组件 (FFmpeg)…」。
 - FFmpeg 的报错会写到 `%LOCALAPPDATA%\FaKeU-TV\ffmpeg\last-error.log`。
-- 组件包为 BtbN 的 `ffmpeg-master-latest-win64-gpl` 静态构建（含 `libx264`），遵循 GPL v3（包内附 `LICENSE.txt` 与来源说明）；Release 附件里也保留单独的 `FaKeU-TV_FFmpeg_win64.zip` 以备手动补装。
+- 组件包为 BtbN 的 `ffmpeg-master-latest-win64-gpl` 静态构建（含 `libx264`），遵循 GPL v3（包内附 `LICENSE.txt` 与来源说明）；若只覆盖了 `yutv.asi` 导致缺少 `ffmpeg.exe`，程序会自动补装，也可以直接重新解压完整发布包。
 
 ## 浏览器扩展
 
