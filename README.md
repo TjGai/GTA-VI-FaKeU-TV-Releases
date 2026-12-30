@@ -34,16 +34,13 @@
 - **广告拦截与浏览器扩展** —— 内置去广告，并支持解压后的 Chrome / Edge 扩展（uBlock Origin、SponsorBlock、7TV 等）。
 - **GTA VI 原生电视提示** —— 靠近或观看电视时，右下角出现游戏原生提示：`[F]` 暂停 / 播放。
 - **手柄快捷键（Xbox 布局）** —— 十字键 `←` / `→` 快退 / 快进 5 秒（可长按连续触发），`LT` / `RT` 上一个 / 下一个视频，十字键 `↑` / `↓` 音量 + / −，`A` 播放 / 暂停；只在看电视时接管这几颗键。
-- **首次使用激活** —— 首次启动弹出激活小窗并显示本机**机器码**，把机器码发给作者换取**验证码**，粘贴后点「激活」（离线验签，一机一码）；激活后写入 `mods\yutv.license`，以后启动不再询问。**重装系统或重新安装后机器码会变 / 许可文件被删，需要重新激活。**
 
 ## 安装
 
-1. 从 [Releases](https://github.com/TjGai/GTA-VI-FaKeU-TV-Releases/releases) 下载最新压缩包（文件名带版本号，例如 `FaKeU-TV_v3.1.13-debug.zip`）。
-   > 目前发布页提供的是带激活验证的最新预发布包（预发布标记）；旧版 `v3.1.0` 因不含激活验证已下架。
+1. 从 [Releases](https://github.com/TjGai/GTA-VI-FaKeU-TV-Releases/releases) 下载最新压缩包（文件名带版本号，例如 `FaKeU-TV_v3.1.22-debug.zip`）。
 2. 把压缩包里的 `yutv.asi`、`yutv.toml`、`ffmpeg.exe` 一起复制到 VODKA / VISE 的 `mods` 目录（通常是 `%LOCALAPPDATA%\VODKA\mods\`），即最终为 `mods\yutv.asi`、`mods\yutv.toml`、`mods\ffmpeg.exe`。
-3. 启动 GTA VI：首次使用会弹出「法克鱿TV · 首次激活」小窗，点「复制机器码」把机器码发给作者换取**验证码**，粘贴后点「激活」（成功后会生成 `mods\yutv.license`，下次启动不再询问）。
-4. 在游戏里打开电视，按 **`T`** 呼出法克鱿TV窗口。
-5. 播放 AVI / MPG / RMVB / WMV / TS 等格式所需的**视频解码组件 (FFmpeg)** 已随包提供（就是第 2 步里的 `ffmpeg.exe`）；**以后更新时把新包里的 `ffmpeg.exe` 一并覆盖过去**。如果只覆盖了 `yutv.asi` 导致缺少 `ffmpeg.exe`：第一次打开这类视频时会弹窗提示，点「是」即可自动下载补装到 `%LOCALAPPDATA%\FaKeU-TV\ffmpeg\ffmpeg.exe`；也可以手动把 `ffmpeg.exe` 放到 `mods` 目录（与 `yutv.asi` 同目录）。
+3. 在游戏里打开电视，按 **`T`** 呼出法克鱿TV窗口。
+4. 播放 AVI / MPG / RMVB / WMV / TS 等格式所需的**视频解码组件 (FFmpeg)** 已随包提供（就是第 2 步里的 `ffmpeg.exe`）；**以后更新时把新包里的 `ffmpeg.exe` 一并覆盖过去**。如果只覆盖了 `yutv.asi` 导致缺少 `ffmpeg.exe`：第一次打开这类视频时会弹窗提示，点「是」即可自动下载补装到 `%LOCALAPPDATA%\FaKeU-TV\ffmpeg\ffmpeg.exe`；也可以手动把 `ffmpeg.exe` 放到 `mods` 目录（与 `yutv.asi` 同目录）。
 
 > 每个 Release 都附带 `SHA256SUMS.txt`，可用 `Get-FileHash yutv.asi -Algorithm SHA256` 与其中的 `yutv.asi` 行核对（每次构建哈希不同，只以同一 Release 的校验表为准）。
 
@@ -103,8 +100,7 @@
 
 ## 排障
 
-- **按 `T` 没反应**：确认游戏是通过 VODKA / VISE 加载器启动的（直接 Steam 启动不会加载模组）；进入游戏、能操作角色后再按（启动画面/加载阶段按热键本来就没反应，模组最多等 150 秒 Bink2 加载）；看 `mods\FaKeU-TV.log` 里是否有 `FaKeU-TV v3.1.x starting` 与 `activation: machine=… status=ok`。
-- **激活窗口**：把窗口里显示的机器码完整复制（`XXXX-XXXX-XXXX-XXXX`）发给作者换取验证码；粘贴后点「激活」或按回车。激活成功后生成 `mods\yutv.license`。重装系统 / 更换硬件 / 删掉许可文件后需要重新激活。
+- **按 `T` 没反应**：确认游戏是通过 VODKA / VISE 加载器启动的（直接 Steam 启动不会加载模组）；进入游戏、能操作角色后再按（启动画面/加载阶段按热键本来就没反应，模组最多等 150 秒 Bink2 加载）；看 `mods\FaKeU-TV.log` 里是否有 `FaKeU-TV v3.1.x starting`。
 - **画面黑屏 / 没声音**：确认游戏内电视已打开并按了 `Y`；确认 `ffmpeg.exe` 与 `yutv.asi` 在同一目录。
 
 ---
