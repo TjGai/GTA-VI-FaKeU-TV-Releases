@@ -13,7 +13,7 @@
   <img src="assets/cover.jpg" alt="法克鱿TV Cover" width="780" />
 </p>
 
-在 **GTA VI**（VODKA / VISE 加载器）里，直接播放爱奇艺、优酷、腾讯视频、B站等任意视频网站、电影、本地视频文件，或者任意一个打开的 Windows 窗口——画面直接渲染到游戏内的电视屏幕上，声音从电视扬声器位置发出，带 3D 空间音效。
+在 **GTA VI**（VODKA / VISE 加载器）里，直接播放爱奇艺、优酷、腾讯视频、B站、毒舌电影等任意视频网站、电影、本地视频文件，或者任意一个打开的 Windows 窗口——画面直接渲染到游戏内的电视屏幕上，声音从电视扬声器位置发出，带 3D 空间音效。
 
 > 本仓库只提供**发布包下载与使用说明**，不包含源代码（法克鱿TV 为闭源专有软件）。下载请到 [Releases](https://github.com/TjGai/GTA-VI-FaKeU-TV-Releases/releases)。
 
@@ -27,7 +27,7 @@
 
 - **真正的游戏内电视渲染** —— 画面直接写入 GTA VI 电视的 Bink2 缓冲（`1920×1080`），保留游戏的光照、反射与透视。
 - **电视 3D 空间音效** —— 声音从游戏内电视扬声器发出，看电视时按键盘 **`-` / `=`** 或手柄十字键 `↑` / `↓` 调音量，每步 25%，按住不放连续触发；也可在 `yutv.toml` 中修改音量与键位；音频输出额外内置 **×2 增益**。
-- **内置浏览器（`WebView2`）** —— 深色单行工具栏，可自定义的 **法克鱿TV主页**（预装爱奇艺、优酷、腾讯视频、B站，百度搜索，自动抓取站点图标、增删书签）；Cookie 与登录状态保存在本机（`%LOCALAPPDATA%\FaKeU-TV\Profile\`）。
+- **内置浏览器（`WebView2`）** —— 深色单行工具栏，可自定义的 **法克鱿TV主页**（预装爱奇艺、优酷、腾讯视频、B站、毒舌电影，百度搜索，自动抓取站点图标、增删书签）；Cookie 与登录状态保存在本机（`%LOCALAPPDATA%\FaKeU-TV\Profile\`）。
 - **玩游戏时自动隐身** —— 按 `T`、点 `_` / `X`，或者直接点回 GTA VI，法克鱿TV就会悄悄躲到游戏后面，画面和声音继续投放。
 - **本地文件与窗口采集** —— 播放磁盘上的 **MP4 / MKV / AVI / MPG / RMVB / TS / WMV / WebM / MOV / FLV** 等格式，或把任意窗口 / 显示器投到电视上。
 - **播放列表** —— 批量添加视频，支持上一首 / 下一首、**顺序 / 列表循环 / 单曲循环 / 随机** 四种播放模式。
@@ -37,7 +37,7 @@
 
 ## 安装
 
-1. 从 [Releases](https://github.com/TjGai/GTA-VI-FaKeU-TV-Releases/releases) 下载最新压缩包（文件名带版本号，例如 `FaKeU-TV_v3.2.1.zip`）。
+1. 从 [Releases](https://github.com/TjGai/GTA-VI-FaKeU-TV-Releases/releases) 下载最新压缩包（文件名带版本号，例如 `FaKeU-TV_v3.2.2.zip`）。
 2. 把压缩包里的 `yutv.asi`、`yutv.toml`、`ffmpeg.exe`、`AdGuard.crx`、`AdGuard-LICENSE.txt`、`AdGuard-NOTICE.txt` 一起复制到 VODKA / VISE 的 `mods` 目录（通常是 `%LOCALAPPDATA%\VODKA\mods\`），即最终为 `mods\yutv.asi`、`mods\yutv.toml`、`mods\ffmpeg.exe`、`mods\AdGuard.crx` 等（许可证与来源说明两个文本文件放同目录即可）。
 3. 在游戏里打开电视，按 **`T`** 呼出法克鱿TV窗口。
 4. 播放 AVI / MPG / RMVB / WMV / TS 等格式所需的**视频解码组件 (FFmpeg)** 已随包提供（就是第 2 步里的 `ffmpeg.exe`）；**以后更新时把新包里的 `ffmpeg.exe` 一并覆盖过去**。如果只覆盖了 `yutv.asi` 导致缺少 `ffmpeg.exe`：第一次打开这类视频时会弹窗提示，点「是」即可自动下载补装到 `%LOCALAPPDATA%\FaKeU-TV\ffmpeg\ffmpeg.exe`；也可以手动把 `ffmpeg.exe` 放到 `mods` 目录（与 `yutv.asi` 同目录）。
@@ -103,7 +103,7 @@
 
 ## 排障
 
-- **按 `T` 没反应**：确认游戏是通过 VODKA / VISE 加载器启动的（直接 Steam 启动不会加载模组）；进入游戏、能操作角色后再按（启动画面/加载阶段按热键本来就没反应，模组最多等 150 秒 Bink2 加载）；看 `mods\FaKeU-TV.log` 里是否有 `FaKeU-TV v3.2.1 starting`。
+- **按 `T` 没反应**：确认游戏是通过 VODKA / VISE 加载器启动的（直接 Steam 启动不会加载模组）；进入游戏、能操作角色后再按（启动画面/加载阶段按热键本来就没反应，模组最多等 150 秒 Bink2 加载）；看 `mods\FaKeU-TV.log` 里是否有 `FaKeU-TV v3.2.2 starting`。
 - **画面黑屏 / 没声音**：确认游戏内电视已打开并按了 `Y`；确认 `ffmpeg.exe` 与 `yutv.asi` 在同一目录。
 
 ---
