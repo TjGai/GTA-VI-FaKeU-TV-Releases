@@ -26,19 +26,19 @@
 ## 功能
 
 - **真正的游戏内电视渲染** —— 画面直接写入 GTA VI 电视的 Bink2 缓冲（`1920×1080`），保留游戏的光照、反射与透视。
-- **电视 3D 空间音效** —— 声音从游戏内电视扬声器发出，窗口内提供 `0–400%` 音量滑块，右侧数值框可直接输入数字（如 `175`）精准设定，超出 0–400 或非法输入会自动恢复上一个数字；音频输出额外内置 **×2 增益**。
+- **电视 3D 空间音效** —— 声音从游戏内电视扬声器发出，默认 `250%`，可在 `0–400%` 之间调节：看电视时按键盘 **`-` / `=`** 或手柄十字键 `↑` / `↓`，每步 25%，按住不放连续触发；也可在 `yutv.toml` 中修改默认音量与键位；音频输出额外内置 **×2 增益**。
 - **内置浏览器（`WebView2`）** —— 深色单行工具栏，可自定义的 **法克鱿TV主页**（预装爱奇艺、优酷、腾讯视频、B站，百度搜索，自动抓取站点图标、增删书签）；Cookie 与登录状态保存在本机（`%LOCALAPPDATA%\FaKeU-TV\Profile\`）。
 - **玩游戏时自动隐身** —— 按 `T`、点 `_` / `X`，或者直接点回 GTA VI，法克鱿TV就会悄悄躲到游戏后面，画面和声音继续投放。
 - **本地文件与窗口采集** —— 播放磁盘上的 **MP4 / MKV / AVI / MPG / RMVB / TS / WMV / WebM / MOV / FLV** 等格式，或把任意窗口 / 显示器投到电视上。
 - **播放列表** —— 批量添加视频，支持上一首 / 下一首、**顺序 / 列表循环 / 单曲循环 / 随机** 四种播放模式。
-- **广告拦截与浏览器扩展** —— 内置去广告，并支持解压后的 Chrome / Edge 扩展（uBlock Origin、SponsorBlock、7TV 等）。
+- **AdGuard 广告拦截与浏览器扩展** —— 内置 AdGuard 浏览器扩展负责网页广告拦截，工具栏右上角的盾牌按钮即为扩展按钮（启用时亮起、关闭时置灰），点击弹出扩展标准面板；菜单 ☰ →「AdGuard 广告拦截」可开关，`yutv.toml` 中 `adguard = true` 设定默认状态。同时支持解压后的 Chrome / Edge 扩展（uBlock Origin、SponsorBlock、7TV 等）。
 - **GTA VI 原生电视提示** —— 靠近或观看电视时，右下角出现游戏原生提示：`[F]` 暂停 / 播放。
 - **手柄快捷键（Xbox 布局）** —— 十字键 `←` / `→` 快退 / 快进 5 秒（可长按连续触发），`LT` / `RT` 上一个 / 下一个视频，十字键 `↑` / `↓` 音量 + / −，`A` 播放 / 暂停；只在看电视时接管这几颗键。
 
 ## 安装
 
-1. 从 [Releases](https://github.com/TjGai/GTA-VI-FaKeU-TV-Releases/releases) 下载最新压缩包（文件名带版本号，例如 `FaKeU-TV_v3.1.22-debug.zip`）。
-2. 把压缩包里的 `yutv.asi`、`yutv.toml`、`ffmpeg.exe` 一起复制到 VODKA / VISE 的 `mods` 目录（通常是 `%LOCALAPPDATA%\VODKA\mods\`），即最终为 `mods\yutv.asi`、`mods\yutv.toml`、`mods\ffmpeg.exe`。
+1. 从 [Releases](https://github.com/TjGai/GTA-VI-FaKeU-TV-Releases/releases) 下载最新压缩包（文件名带版本号，例如 `FaKeU-TV_v3.1.23-debug.zip`）。
+2. 把压缩包里的 `yutv.asi`、`yutv.toml`、`ffmpeg.exe`、`AdGuard.crx`、`AdGuard-LICENSE.txt`、`AdGuard-NOTICE.txt` 一起复制到 VODKA / VISE 的 `mods` 目录（通常是 `%LOCALAPPDATA%\VODKA\mods\`），即最终为 `mods\yutv.asi`、`mods\yutv.toml`、`mods\ffmpeg.exe`、`mods\AdGuard.crx` 等（许可证与来源说明两个文本文件放同目录即可）。
 3. 在游戏里打开电视，按 **`T`** 呼出法克鱿TV窗口。
 4. 播放 AVI / MPG / RMVB / WMV / TS 等格式所需的**视频解码组件 (FFmpeg)** 已随包提供（就是第 2 步里的 `ffmpeg.exe`）；**以后更新时把新包里的 `ffmpeg.exe` 一并覆盖过去**。如果只覆盖了 `yutv.asi` 导致缺少 `ffmpeg.exe`：第一次打开这类视频时会弹窗提示，点「是」即可自动下载补装到 `%LOCALAPPDATA%\FaKeU-TV\ffmpeg\ffmpeg.exe`；也可以手动把 `ffmpeg.exe` 放到 `mods` 目录（与 `yutv.asi` 同目录）。
 
@@ -58,7 +58,9 @@
 
 ## 浏览器扩展
 
-- 广告拦截由自带的「内置广告拦截 (AdBlock)」开关负责（菜单 ☰ →「内置广告拦截 (AdBlock)」）。
+- **内置 AdGuard 广告拦截**：AdGuard Browser Extension 5.6.4.25 随发布包提供（`AdGuard.crx`，GPL v3，许可证与来源见 `AdGuard-LICENSE.txt` / `AdGuard-NOTICE.txt`）。启动时自动解压到固定目录 `%LOCALAPPDATA%\FaKeU-TV\FaKeU-TV_Extensions\AdGuard` 并加载，首次使用静默完成配置，不弹安装向导；扩展配置随浏览器配置目录保存，后续更新无需重新配置。
+- **扩展按钮**：工具栏右上角的盾牌按钮打开 AdGuard 标准面板（无边框小弹窗，点击别处自动关闭；面板里的「设置」「过滤日志」「关于」等页面会在主浏览器窗口打开）。盾牌亮起表示广告拦截已启用，置灰表示已关闭。
+- **开关**：菜单 ☰ →「AdGuard 广告拦截」可随时开关（关闭后立即停止拦截并刷新当前页面）；`yutv.toml` 的 `adguard = true` 设定默认是否启用。旧版内置的 AdBlock 开关已由 AdGuard 取代。
 - 扩展目录：`%LOCALAPPDATA%\FaKeU-TV\FaKeU-TV_Extensions\`（首次运行自动创建，里面带一份 `README.txt` 说明）。把解压后的 Chrome / Edge 扩展（每个扩展单独一个文件夹、内含 `manifest.json`）放进去，重启法克鱿TV即可自动加载；菜单 ☰ →「Chrome / Edge 扩展文件夹...」或托盘「扩展文件夹...」可直接打开该目录。
 - 也支持把扩展放在 `mods\FaKeU-TV_Extensions\` 下，同样会被加载。
 
@@ -78,6 +80,7 @@
 | 电视前按 **`,` / `.`** | 快退 / 快进 5 秒（转码 / 换封装的视频同样有效；按住不放约 0.45 秒后每 0.5 秒连续触发一次） |
 | 电视前按 **`[` / `]`** | 上一个 / 下一个视频（随机播放时随机切换） |
 | 电视前按 **`F`**，或按 **`P`** | 暂停 / 播放 |
+| 电视前按 **`-` / `=`** | 音量 − / +（每步 25%，按住不放连续触发） |
 
 ### 手柄快捷键（Xbox 布局）
 
@@ -85,7 +88,7 @@
 |---|---|---|
 | **十字键 ← / →** | 快退 / 快进 5 秒（长按连续触发） | `,` / `.` |
 | **LT / RT** | 上一个 / 下一个视频 | `[` / `]` |
-| **十字键 ↑ / ↓** | 音量 + / −（每步 25%，长按连发） | 音量滑块 |
+| **十字键 ↑ / ↓** | 音量 + / −（每步 25%，长按连发） | `-` / `=` |
 | **A** | 播放 / 暂停 | `F` / `P` |
 
 - **只在「电视投屏中 + 窗口收起」时生效**；看电视时这几颗键会被接管（屏蔽游戏响应），离开电视立刻恢复原样。摇杆、其他按键始终照常传给游戏。
