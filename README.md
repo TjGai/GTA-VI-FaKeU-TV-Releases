@@ -37,7 +37,7 @@
 
 ## 安装
 
-1. 从 [Releases](https://github.com/TjGai/GTA-VI-FaKeU-TV-Releases/releases) 下载最新压缩包（文件名带版本号，例如 `FaKeU-TV_v3.1.23-debug.zip`）。
+1. 从 [Releases](https://github.com/TjGai/GTA-VI-FaKeU-TV-Releases/releases) 下载最新压缩包（文件名带版本号，例如 `FaKeU-TV_v3.1.24-debug.zip`）。
 2. 把压缩包里的 `yutv.asi`、`yutv.toml`、`ffmpeg.exe`、`AdGuard.crx`、`AdGuard-LICENSE.txt`、`AdGuard-NOTICE.txt` 一起复制到 VODKA / VISE 的 `mods` 目录（通常是 `%LOCALAPPDATA%\VODKA\mods\`），即最终为 `mods\yutv.asi`、`mods\yutv.toml`、`mods\ffmpeg.exe`、`mods\AdGuard.crx` 等（许可证与来源说明两个文本文件放同目录即可）。
 3. 在游戏里打开电视，按 **`T`** 呼出法克鱿TV窗口。
 4. 播放 AVI / MPG / RMVB / WMV / TS 等格式所需的**视频解码组件 (FFmpeg)** 已随包提供（就是第 2 步里的 `ffmpeg.exe`）；**以后更新时把新包里的 `ffmpeg.exe` 一并覆盖过去**。如果只覆盖了 `yutv.asi` 导致缺少 `ffmpeg.exe`：第一次打开这类视频时会弹窗提示，点「是」即可自动下载补装到 `%LOCALAPPDATA%\FaKeU-TV\ffmpeg\ffmpeg.exe`；也可以手动把 `ffmpeg.exe` 放到 `mods` 目录（与 `yutv.asi` 同目录）。
