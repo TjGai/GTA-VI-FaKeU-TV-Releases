@@ -37,7 +37,7 @@
 
 ## 安装
 
-1. 从 [Releases](https://github.com/TjGai/GTA-VI-FaKeU-TV-Releases/releases) 下载最新压缩包（文件名带版本号，例如 `FaKeU-TV_v3.2.9.zip`）。
+1. 从 [Releases](https://github.com/TjGai/GTA-VI-FaKeU-TV-Releases/releases) 下载最新压缩包（文件名带版本号，例如 `FaKeU-TV_v3.2.10.zip`）。
 2. 把压缩包里的 `FaKeU-TV.asi`、`FaKeU-TV.toml`、`ffmpeg.exe`、`AdGuard.crx`、`AdGuard-LICENSE.txt`、`AdGuard-NOTICE.txt` 一起复制到 VODKA / VISE 的 `mods` 目录（通常是 `%LOCALAPPDATA%\VODKA\mods\`），即最终为 `mods\FaKeU-TV.asi`、`mods\FaKeU-TV.toml`、`mods\ffmpeg.exe`、`mods\AdGuard.crx` 等（许可证与来源说明两个文本文件放同目录即可）。
 3. **从旧版本升级**：先删掉 `mods` 目录里旧版本留下的模组文件（旧命名的 `.asi` 与 `.toml`），再放入新包里的 `FaKeU-TV.asi` 与 `FaKeU-TV.toml`；旧配置与本地数据会自动接管，无需重新设置。
 4. 在游戏里打开电视，按 **`T`** 呼出法克鱿TV窗口。
@@ -104,7 +104,7 @@
 
 ## 排障
 
-- **按 `T` 没反应**：确认游戏是通过 VODKA / VISE 加载器启动的（直接 Steam 启动不会加载模组）；进入游戏、能操作角色后再按（启动画面/加载阶段按热键本来就没反应，模组最多等 150 秒 Bink2 加载）；看 `mods\FaKeU-TV.log` 里是否有 `FaKeU-TV v3.2.9 starting`。
+- **按 `T` 没反应**：确认游戏是通过 VODKA / VISE 加载器启动的（直接 Steam 启动不会加载模组）；进入游戏、能操作角色后再按（启动画面/加载阶段按热键本来就没反应，模组最多等 150 秒 Bink2 加载）；看 `mods\FaKeU-TV.log` 里是否有 `FaKeU-TV v3.2.10 starting`。
 - **画面黑屏 / 没声音**：确认游戏内电视已打开并按了 `Y`；确认 `ffmpeg.exe` 与 `FaKeU-TV.asi` 在同一目录。
 
 ---
